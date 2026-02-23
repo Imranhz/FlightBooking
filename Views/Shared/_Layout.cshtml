@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Flight Booking</title>
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" />
+</head>
+<body>
+    <div class="container">
+        <header class="border-bottom py-4 mb-4">
+            <h1 class="mb-0 site-title">✈️ Flight Booking</h1>
+        </header>
+
+        <nav class="site-nav mb-4">
+            <ul>
+                <li><a href="/Home/Index">Home</a></li>
+                <li><a href="/Flight/Add">Add Flight</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="bg-light text-center py-3 mt-5 border-top">
+        <div class="container">
+            <p class="mb-0 footer-text">&copy; 2026 Flight Booking. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

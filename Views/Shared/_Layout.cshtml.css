@@ -1,0 +1,46 @@
+:root {
+    --bs-link-color: #0d6efd;
+}
+
+html, body {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+body > main {
+    flex: 1;
+}
+
+.airline-logo {
+    font-size: 1.5rem;
+    margin-right: 0.5rem;
+}
+
+.navbar-dark .navbar-brand {
+    font-weight: bold;
+    font-size: 1.3rem;
+}
+
+.table {
+    margin-bottom: 0;
+}
+
+.btn-sm {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.875rem;
+}
+
+h2 {
+    margin-bottom: 2rem;
+    color: #333;
+}
+
+.alert {
+    border-radius: 0.375rem;
+}
+
+.form-control:focus {
+    border-color: #0d6efd;
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.25);
+}
